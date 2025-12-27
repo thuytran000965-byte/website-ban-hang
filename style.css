@@ -1,0 +1,94 @@
+/* Reset cơ bản */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Toàn trang */
+body {
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #222;
+}
+
+/* Hero */
+header {
+  padding: 24px 16px;
+  background: #ffffff;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 16px;
+  margin-bottom: 16px;
+  color: #555;
+}
+
+button {
+  padding: 14px 20px;
+  font-size: 16px;
+  background: #e63946;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  width: 100%;
+}
+
+/* Section */
+section {
+  padding: 20px 16px;
+  background: #ffffff;
+  margin-top: 12px;
+}
+
+section h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* Giá */
+strong {
+  font-size: 24px;
+  color: #e63946;
+}
+
+/* Footer */
+footer {
+  padding: 16px;
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+}
+header img {
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto 16px;
+  display: block;
+  border-radius: 8px;
+}
+.cta {
+  display: block;
+  text-align: center;
+  padding: 14px 20px;
+  font-size: 16px;
+  background: #06c755;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
